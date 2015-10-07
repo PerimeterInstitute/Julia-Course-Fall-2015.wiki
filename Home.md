@@ -5,7 +5,7 @@ This course will give a basic introduction to the computer language [Julia](http
 ## When and Where:
 - Fall 2015, October 8 to December 10
 - Thursdays from 14:00 to 16:00
-- Bob Room, Perimeter Institute (some exceptions apply)
+- Bob Room, Perimeter Institute (some exceptions apply: Alice Room on Oct. 15, Oct. 22, Nov. 5; no class on Oct. 29)
 - Erik Schnetter <eschnetter@perimeterinstitute.ca>
 - [github.com/PerimeterInstitute/Julia-Course-Fall-2015/wiki](https://github.com/PerimeterInstitute/Julia-Course-Fall-2015/wiki)
 
