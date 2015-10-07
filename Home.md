@@ -2,7 +2,7 @@
 
 This course will give a basic introduction to the computer language [Julia](http://julialang.org) and related software packages for scientific computing.
 
-## When, Where, Who:
+## When and Where:
 - Fall 2015, October 8 to December 10
 - Thursdays from 14:00 to 16:00
 - Bob Room, Perimeter Institute (some exceptions apply)
@@ -21,3 +21,18 @@ Installing Julia and/or accessing Julia on our servers will be described in the 
 The course will consist of two halves. In the first few weeks, I will describe various aspects of Julia via lectures. In the second half, you will use Julia in projects that should be related to your research, and we will discuss topics as they arise. It is okay to drop out of the course if your interests change. It is not okay to just "sit in" without participating.
 
 Given the nature of the course, homework "assignments" will be informal. I expect participants to give presentations on certain topics according to their interests, substituting for some of the lectures. Contact me if you want to take this course for official university credit.
+
+## Possible Syllabus:
+- Introduction to Julia
+- Julia's type system (parameterized types, dispatch); connection to C++
+- Macros, generated functions; connection to Lisp
+- Concurrent and Distributed Programming
+- Linear Algebra
+- Graphics, Plotting
+- Software Engineering (modules, packages, Github, Travis, Coveralls)
+- Performance: type stability, profiling, disassembling
+- Persistence, HDF5, JLD
+- Interfacing with Python, C, Fortran
+- Solving a PDE in Julia
+- Introduce various external Julia packages
+- Watch various [JuliaCon](http://juliacon.org/2015/) movies
