@@ -36,5 +36,5 @@ Given the nature of the course, homework "assignments" will be informal. I expec
 - Persistence, HDF5, JLD
 - Interfacing with Python, C, Fortran
 - Solving a PDE in Julia
-- Introduce various external Julia packages
+- Introduce various external [Julia packages](http://pkg.julialang.org)
 - Watch various [JuliaCon](http://juliacon.org/2015/) movies
