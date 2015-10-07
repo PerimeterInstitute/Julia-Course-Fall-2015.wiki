@@ -1,6 +1,6 @@
 # Welcome to the Julia-Course-Fall-2015 wiki!
 
-![Julia logo](http://www.google.com/url?q=http%3A%2F%2Fen.wikipedia.org%2Fwiki%2FFile%3AJulia_%2528programming_language%2529_logo.png&sa=D&sntz=1&usg=AFQjCNHQ9Cxw1xTtVJhJykX5UCS9ao5wow)
+![Julia logo](https://en.wikipedia.org/wiki/File:Julia_prog_language.svg)
 
 This course will give a basic introduction to the computer language [Julia](http://julialang.org) and related software packages for scientific computing.
 
