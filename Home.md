@@ -26,15 +26,15 @@ Given the nature of the course, homework "assignments" will be informal. I expec
 
 ## Possible Syllabus:
 - Introduction to Julia
-- Julia's type system (parameterized types, dispatch); connection to C++
-- Macros, generated functions; connection to Lisp
-- Concurrent and Distributed Programming
-- Linear Algebra
-- Graphics, Plotting
-- Software Engineering (modules, packages, Github, Travis, Coveralls)
-- Performance: type stability, profiling, disassembling
-- Persistence, HDF5, JLD
-- Interfacing with Python, C, Fortran
-- Solving a PDE in Julia
+- Julia's type system (parameterized types, dispatch); connection to C++ (all)
+- Macros, generated functions; connection to Lisp (3)
+- Concurrent and Distributed Programming (all)
+- Linear Algebra (all)
+- Graphics, Plotting (3/4)
+- Software Engineering (modules, packages, Github, Travis, Coveralls) (8)
+- Performance: type stability, profiling, disassembling (1/2)
+- Persistence, HDF5, JLD (2)
+- Interfacing with Python, C, Fortran (all)
+- Solving a PDE in Julia (1/2)
 - Introduce various external [Julia packages](http://pkg.julialang.org)
 - Watch various [JuliaCon](http://juliacon.org/2015/) movies
