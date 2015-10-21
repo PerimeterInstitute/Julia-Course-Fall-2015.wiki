@@ -6,8 +6,8 @@ This course will give a basic introduction to the computer language [Julia](http
 
 ## When and Where:
 - Fall 2015, October 8 to December 10
-- Thursdays from 14:00 to 16:00
-- Bob Room, Perimeter Institute (some exceptions apply: Alice Room on Oct. 15, Oct. 22, Nov. 5; no class on Oct. 29)
+- **Time change:** Thursdays from 16:00 to 18:00 (no class on Oct. 29)
+- Alice Room, Perimeter Institute
 - Erik Schnetter <eschnetter@perimeterinstitute.ca>
 - [github.com/PerimeterInstitute/Julia-Course-Fall-2015/wiki](https://github.com/PerimeterInstitute/Julia-Course-Fall-2015/wiki)
 
@@ -24,12 +24,16 @@ The course will consist of two halves. In the first few weeks, I will describe v
 
 Given the nature of the course, homework "assignments" will be informal. I expect participants to give presentations on certain topics according to their interests, substituting for some of the lectures. Contact me if you want to take this course for official university credit.
 
-## Possible Syllabus:
-- Introduction to Julia
-- Julia's type system (parameterized types, dispatch); connection to C++ (all)
+## Past Lectures:
+- 2015-10-08: Introduction to Julia
+- 2015-10-15: Julia's type system (parameterized types, dispatch); connection to C++
+
+## Next Lecture:
+- 2015-10-22: Linear Algebra
+
+## Possible Future Lectures:
 - Macros, generated functions; connection to Lisp (3)
 - Concurrent and Distributed Programming (all)
-- Linear Algebra (all)
 - Graphics, Plotting (3/4)
 - Software Engineering (modules, packages, Github, Travis, Coveralls) (8)
 - Performance: type stability, profiling, disassembling (1/2)
