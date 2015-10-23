@@ -32,3 +32,12 @@ Note:
 - If you pass a function as argument to a function, it is customary to not specify a type constraint for this argument, as in `function secant(f, xlo::Real, xhi::Real, dx::Real)`
 - To test performance (in the sense of number of iterations required), use the `info` command to output a message during each iteration
 - As a test, find the value of `sqrt(2)` to 100 digits. Hint: Solve `x^2-2==0`, and use the `BigFloat` type.
+
+## Homework 3: Matrix multiplication
+
+This assignment teaches linear algebra operations via explicit `for` loops.
+
+Write a function that accepts as input two rank-3 tensors `A_kil` and `B_ljk`, and that calculate the traces `T_ij := A_kil B_ljk`.
+- Calculate this trace via explicit `for` loops
+- Use `reshape` to calculate the traces also via built-in linear algebra calls, i.e. without `for` loops
+- Compare code size, clarity, time needed to develop the code, and performance (using `@time`, for reasonably large matrices)
