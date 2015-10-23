@@ -27,8 +27,6 @@ Given the nature of the course, homework "assignments" will be informal. I expec
 ## Past Lectures:
 - 2015-10-08: Introduction to Julia [(some slides)](https://github.com/PerimeterInstitute/Julia-Course-Fall-2015/blob/master/Introduction.pptx)
 - 2015-10-15: Julia's type system (parameterized types, dispatch); connection to C++ [(Julia notebook)](https://github.com/PerimeterInstitute/Julia-Course-Fall-2015/blob/master/Julia-type-system.ipynb)
-
-## Next Lecture:
 - 2015-10-22: Linear Algebra
 
 ## Possible Future Lectures:
