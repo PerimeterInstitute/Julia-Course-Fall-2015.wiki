@@ -33,6 +33,10 @@ Given the nature of the course, homework "assignments" will be informal. I expec
 - 2015-10-15: Julia's type system (parameterized types, dispatch); connection to C++ [(Julia notebook)](https://github.com/PerimeterInstitute/Julia-Course-Fall-2015/blob/master/Julia-type-system.ipynb)
 - 2015-10-22: Linear Algebra
 
+## Next Lecture (November 5):
+- Software Engineering (modules, packages, Github, Travis, Coveralls) (8)
+- Performance: type stability, profiling, disassembling (1/2)
+
 ## Possible Future Lectures:
 - Macros, generated functions; connection to Lisp (3)
 - Concurrent and Distributed Programming (all)
