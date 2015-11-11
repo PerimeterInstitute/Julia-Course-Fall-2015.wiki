@@ -32,17 +32,15 @@ Given the nature of the course, homework "assignments" will be informal. I expec
 - 2015-10-08: Introduction to Julia [(some slides)](https://github.com/PerimeterInstitute/Julia-Course-Fall-2015/blob/master/Introduction.pptx)
 - 2015-10-15: Julia's type system (parameterized types, dispatch); connection to C++ [(Julia notebook)](https://github.com/PerimeterInstitute/Julia-Course-Fall-2015/blob/master/Julia-type-system.ipynb)
 - 2015-10-22: Linear Algebra [(Andreas Noack's notebook)](http://andreasnoack.github.io/talks/2015AprilStanford_AndreasNoack.ipynb)
-
-## Next Lecture (November 5):
 - Software Engineering (modules, packages, Github, Travis, Coveralls) (8)
+
+## Next Lecture (November 12):
 - Performance: type stability, profiling, disassembling (1/2)
 
 ## Possible Future Lectures:
 - Macros, generated functions; connection to Lisp (3)
 - Concurrent and Distributed Programming (all)
 - Graphics, Plotting (3/4)
-- Software Engineering (modules, packages, Github, Travis, Coveralls) (8)
-- Performance: type stability, profiling, disassembling (1/2)
 - Persistence, HDF5, JLD (2)
 - Interfacing with Python, C, Fortran (all)
 - Solving a PDE in Julia (1/2)
