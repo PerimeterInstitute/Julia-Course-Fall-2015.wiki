@@ -38,13 +38,13 @@ Given the nature of the course, homework "assignments" will be informal. I expec
 
 ## Next Lecture (November 12):
 - Performance: type stability, profiling, disassembling (1/2)
+- Concurrent and Distributed Programming (all)
+- Solving a PDE in Julia (1/2)
 
 ## Possible Future Lectures:
 - Macros, generated functions; connection to Lisp (3)
-- Concurrent and Distributed Programming (all)
 - Graphics, Plotting (3/4)
 - Persistence, HDF5, JLD (2)
 - Interfacing with Python, C, Fortran (all)
-- Solving a PDE in Julia (1/2)
 - Introduce various external [Julia packages](http://pkg.julialang.org)
 - Watch various [JuliaCon](http://juliacon.org/2015/) movies
