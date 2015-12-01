@@ -7,7 +7,7 @@ This course will give a basic introduction to the computer language [Julia](http
 ## When and Where:
 - Fall 2015, October 8 to December 10
 - **Time change:** Thursdays from 16:00 to 18:00 (no class on Oct. 29)
-- Alice Room, Perimeter Institute
+- Alice Room, Perimeter Institute (except Thu Dec 3: Time Room)
 - Erik Schnetter <eschnetter@perimeterinstitute.ca>
 - [github.com/PerimeterInstitute/Julia-Course-Fall-2015/wiki](https://github.com/PerimeterInstitute/Julia-Course-Fall-2015/wiki)
 
@@ -42,8 +42,9 @@ Given the nature of the course, homework "assignments" will be informal. I expec
 ## No lecture November 26
 - Consider attending PI Day instead.
 
-## Next Lecture (December 3):
+## Next Lecture (December 3, TIME ROOM):
 - Solving a PDE in Julia (1/2) [continued]
+- Handling graphs
 
 ## Possible Future Lectures:
 - Macros, generated functions; connection to Lisp (3)
